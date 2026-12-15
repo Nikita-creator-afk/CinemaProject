@@ -1,7 +1,0 @@
-com\cinema\model\Session.class
-com\cinema\web\AddSessionServlet.class
-com\cinema\util\PageBean.class
-com\cinema\web\SessionListServlet.class
-com\cinema\model\Movie.class
-com\cinema\dao\SessionDaoInMemory.class
-com\cinema\dao\SessionDao.class
